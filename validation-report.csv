@@ -1,0 +1,4 @@
+case_id,case_type,expected_result,observed_result,status
+VC-01,Normal case,Valid row renders card without flags,Rendered cleanly,PASS
+VC-02,Missing input,Blank price or category flagged without crash,Flagged in UI,PASS
+VC-03,Constraint violation,Duplicate product_id or negative stock/price flagged,Flagged in UI,PASS
